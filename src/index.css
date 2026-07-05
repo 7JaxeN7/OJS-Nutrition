@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/* TEMA: Renkler ve fontlar tek yerden yönetilir.
+   Tailwind v4'te @theme içinde tanımladığın her değişken otomatik olarak
+   sınıfa dönüşür. Örn: --color-brand -> bg-brand, text-brand, border-brand */
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  /* Renkler — Figma'dan alındı. Tasarım ağırlıklı siyah/beyaz/gri + altın vurgu. */
+  --color-brand: #f9c400; /* altın vurgu — yıldızlar, rozetler */
+  --color-brand-dark: #222222; /* menü barı + birincil butonlar (Sepete Ekle) */
+  --color-ink: #222222; /* koyu metin */
+  --color-muted: #919191; /* gri — kenarlık, ikincil metin */
+}
+
+/* Site her zaman açık temada; koyu-mod ortamlarda da beyaz zemin garantisi. */
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #ffffff;
+}
